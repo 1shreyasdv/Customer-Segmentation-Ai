@@ -1,0 +1,29 @@
+# Python / Backend
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+
+# Environment & Secrets
+.env
+*.env.local
+
+# Database & Runtime Uploads
+*.db
+*.sqlite
+*.sqlite3
+segmentai/backend/uploads/
+
+# Node / Frontend
+node_modules/
+dist/
+.vite/
+npm-debug.log*
+
+# OS & Office temp files
+.DS_Store
+Thumbs.db
+~$*.docx
+.vscode/
